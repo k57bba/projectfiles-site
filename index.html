@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>projectfiles.dev — small, useful things I build</title>
+<meta name="description" content="A home for my apps, experiments and ideas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M9 11h9l2 2h3v9H9z' fill='white'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fafaf9; --surface: #ffffff; --text: #1c1917; --muted: #57534e;
+    --line: #e7e5e4; --accent: #4f46e5; --accent-soft: #eef2ff; --radius: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0c0a09; --surface: #1c1917; --text: #f5f5f4; --muted: #a8a29e;
+            --line: #292524; --accent: #818cf8; --accent-soft: #1e1b4b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 28px 0; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 650; text-decoration: none; color: var(--text); }
+  .logo span.mark { width: 28px; height: 28px; border-radius: 8px; background: var(--accent); display: inline-block; }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 15px; }
+  nav a:hover { color: var(--text); }
+  .hero { padding: 72px 0 56px; }
+  .hero h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; }
+  .hero p { font-size: 19px; color: var(--muted); max-width: 560px; margin: 0; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 48px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+          padding: 24px; text-decoration: none; color: inherit; display: flex; flex-direction: column;
+          transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
+  a.card:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+  .card h3 { margin: 12px 0 6px; font-size: 20px; }
+  .card p { margin: 0 0 16px; color: var(--muted); flex: 1; }
+  .tag { align-self: flex-start; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+         background: var(--accent-soft); color: var(--accent); }
+  .more { font-size: 15px; font-weight: 600; color: var(--accent); }
+  .card.idea { border-style: dashed; background: transparent; }
+  footer { border-top: 1px solid var(--line); margin-top: 80px; padding: 28px 0 40px; color: var(--muted); font-size: 14px;
+           display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/"><span class="mark"></span>projectfiles.dev</a>
+    <nav><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>Small, useful things I build.</h1>
+    <p>A home for my apps, experiments and ideas. Most of them start as a fix for something in my own family's life.</p>
+  </section>
+
+  <h2 id="projects">Projects</h2>
+  <div class="grid">
+    <!-- To add a project, copy this <a class="card"> block and change it. -->
+    <a class="card" href="/projects/schoolsift/">
+      <span class="tag">Private testing</span>
+      <h3>SchoolSift</h3>
+      <p>Turns a pile of school emails into one short daily digest of the dates, forms, payments and closures that matter.</p>
+      <span class="more">Learn more &rarr;</span>
+    </a>
+  </div>
+
+  <h2>Ideas</h2>
+  <div class="grid">
+    <div class="card idea">
+      <span class="tag">Coming soon</span>
+      <h3>Next project</h3>
+      <p>More on the way. Check back soon.</p>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <span>&copy; 2026 projectfiles.dev</span>
+    <span>Contact: <a href="mailto:projectfiles.dev@gmail.com">projectfiles.dev@gmail.com</a></span>
+  </footer>
+</div>
+</body>
+</html>
