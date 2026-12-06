@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jivra — private chat and voice for friend groups</title>
+<meta name="description" content="Jivra is end-to-end encrypted text and voice chat for friend groups. No phone number or email needed: people join from an invite link.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M9 11h9l2 2h3v9H9z' fill='white'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fafaf9; --surface: #ffffff; --text: #1c1917; --muted: #57534e;
+    --line: #e7e5e4; --accent: #4f46e5; --accent-soft: #eef2ff; --radius: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0c0a09; --surface: #1c1917; --text: #f5f5f4; --muted: #a8a29e;
+            --line: #292524; --accent: #818cf8; --accent-soft: #1e1b4b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 28px 0; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 650; text-decoration: none; color: var(--text); }
+  .logo span.mark { width: 28px; height: 28px; border-radius: 8px; background: var(--accent); display: inline-block; }
+  header nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+  .hero { padding: 48px 0 24px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+         background: var(--accent-soft); color: var(--accent); }
+  h1 { font-size: clamp(34px, 6vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 12px; }
+  .lead { font-size: 19px; color: var(--muted); margin: 0; }
+  h2 { font-size: 24px; letter-spacing: -0.01em; margin: 56px 0 16px; }
+  .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; counter-reset: s; }
+  .steps li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+              padding: 18px 20px 18px 64px; position: relative; counter-increment: s; }
+  .steps li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 28px; height: 28px;
+                      border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; font-size: 14px;
+                      display: grid; place-items: center; }
+  .steps strong { display: block; }
+  .steps span { color: var(--muted); }
+  .privacy { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 24px; }
+  .privacy ul { padding-left: 20px; }
+  .privacy li { margin: 10px 0; }
+  .note { color: var(--muted); font-size: 15px; }
+  footer { border-top: 1px solid var(--line); margin-top: 72px; padding: 28px 0 40px; color: var(--muted); font-size: 14px;
+           display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .features div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+  .features strong { display: block; margin-bottom: 4px; }
+  .features span { color: var(--muted); font-size: 15px; }
+  .soon { padding-left: 20px; }
+  .soon li { margin: 8px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/"><span class="mark"></span>projectfiles.dev</a>
+    <nav><a href="/">&larr; All projects</a></nav>
+  </header>
+
+  <section class="hero">
+    <span class="tag">In development</span>
+    <h1>Jivra</h1>
+    <p class="lead">Private text and voice chat for friend groups and families. Everything is end-to-end encrypted, and nobody needs to hand over a phone number or email to join.</p>
+  </section>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Get an invite link</strong><span>Someone already on Jivra sends you a link. That's the only way in, so there's no public directory and no strangers.</span></li>
+    <li><strong>Pick a username</strong><span>No phone number, email address or ID. Just a name and a password.</span></li>
+    <li><strong>Join your group's server</strong><span>Each group gets its own server with text channels and voice channels, so the family chat and the game-night chat stay separate.</span></li>
+  </ol>
+
+  <h2>What works today</h2>
+  <div class="features">
+    <div><strong>Servers and channels</strong><span>Create a server for your group, add text and voice channels, and leave or archive them when you're done.</span></div>
+    <div><strong>Encrypted messages</strong><span>Text is encrypted on your device before it's sent, and only the people in the channel can read it.</span></div>
+    <div><strong>Encrypted voice</strong><span>Hop into a voice channel to talk. Calls are end-to-end encrypted too.</span></div>
+    <div><strong>Every device</strong><span>One app for iPhone, iPad, Android, Windows and Mac.</span></div>
+  </div>
+
+  <h2>Coming next</h2>
+  <ul class="soon">
+    <li>Direct messages and small group chats</li>
+    <li>Push notifications, with mute per channel or per server</li>
+    <li>Replies, reactions, edits, and sharing photos and files</li>
+    <li>Screen share and video</li>
+    <li>Profile pictures, server icons and nicknames</li>
+  </ul>
+
+  <h2 id="privacy">Privacy</h2>
+  <div class="privacy">
+    <ul>
+      <li><strong>End-to-end encrypted.</strong> Messages and voice calls are encrypted on your device. Our server passes them along but can't read or listen to them.</li>
+      <li><strong>No personal details to sign up.</strong> No phone number, email or ID. People join from an invite link.</li>
+      <li><strong>What the server does see.</strong> To deliver messages, the server knows usernames, which servers and channels people are in, and when messages are sent. It never sees what they say.</li>
+      <li><strong>Built on proven tools.</strong> Jivra uses the open <a href="https://matrix.org">Matrix</a> standard for messaging and encryption, and <a href="https://livekit.io">LiveKit</a> for voice. We don't write our own cryptography.</li>
+    </ul>
+  </div>
+
+  <h2 id="contact">Contact</h2>
+  <p>Want an invite, or have feedback? Email <a href="mailto:projectfiles.dev@gmail.com">projectfiles.dev@gmail.com</a>.</p>
+  <p class="note">Last updated December 5, 2026.</p>
+
+  <footer>
+    <span>&copy; 2026 projectfiles.dev</span>
+    <a href="/">All projects</a>
+  </footer>
+</div>
+</body>
+</html>
