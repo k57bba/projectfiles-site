@@ -38,6 +38,7 @@
           transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
   a.card:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 8px 24px rgba(0,0,0,.06); }
   .card h3 { margin: 12px 0 6px; font-size: 20px; }
+  .say { font-size: 14px; font-weight: 400; color: var(--muted); margin-left: 4px; letter-spacing: 0; white-space: nowrap; }
   .card p { margin: 0 0 16px; color: var(--muted); flex: 1; }
   .tag { align-self: flex-start; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
          background: var(--accent-soft); color: var(--accent); }
@@ -85,7 +86,7 @@
          with a <span class="tag">, <h3>, <p> and <span class="more">Learn more &rarr;</span>. -->
     <a class="card" href="/projects/jivra/">
       <span class="tag">In development</span>
-      <h3>Jivra</h3>
+      <h3>Jivra <span class="say" title="How to say it" aria-label="pronounced JYE-vruh">/JYE-vruh/</span></h3>
       <p>Private, end-to-end encrypted text and voice chat for friend groups and families. Join from an invite link, no phone number needed.</p>
       <span class="more">Learn more &rarr;</span>
     </a>
