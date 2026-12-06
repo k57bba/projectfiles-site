@@ -31,6 +31,7 @@
   .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
          background: var(--accent-soft); color: var(--accent); }
   h1 { font-size: clamp(34px, 6vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 12px; }
+  .say { font-size: 18px; font-weight: 400; color: var(--muted); margin-left: 6px; letter-spacing: 0; white-space: nowrap; vertical-align: middle; }
   .lead { font-size: 19px; color: var(--muted); margin: 0; }
   h2 { font-size: 24px; letter-spacing: -0.01em; margin: 56px 0 16px; }
   .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; counter-reset: s; }
@@ -84,7 +85,7 @@
 
   <section class="hero">
     <span class="tag">In development</span>
-    <h1>Jivra</h1>
+    <h1>Jivra <span class="say" title="How to say it" aria-label="pronounced JYE-vruh">/JYE-vruh/</span></h1>
     <p class="lead">Private text and voice chat for friend groups and families. Everything is end-to-end encrypted, and nobody needs to hand over a phone number or email to join.</p>
   </section>
 
