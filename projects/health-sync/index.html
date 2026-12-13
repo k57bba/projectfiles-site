@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Health Sync — my Apple Health data, in my own cloud</title>
-<meta name="description" content="Health Sync is a personal project that copies my Apple Health data to my own AWS account, shows it on a dashboard, and lets me ask Claude about trends like VO2 max.">
+<title>Health Sync — projectfiles.dev</title>
+<meta name="description" content="Health Sync: my Apple Health data on a private dashboard I can check from anywhere, and ask Claude about.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M9 11h9l2 2h3v9H9z' fill='white'/%3E%3C/svg%3E">
 <style>
   :root {
@@ -86,34 +86,34 @@
   <section class="hero">
     <span class="tag">Personal project</span>
     <h1>Health Sync</h1>
-    <p class="lead">My Apple Health data, synced automatically to my own cloud, so I can track VO2 max, heart rate, sleep and more on a dashboard and ask Claude about the trends.</p>
+    <p class="lead">My Apple Health data on a private dashboard I can open from any browser, and ask Claude about. It runs on my own cloud account, so the data stays mine.</p>
   </section>
 
   <h2>How it works</h2>
   <ol class="steps">
-    <li><strong>An iPhone app reads Apple Health</strong><span>A small app I wrote reads the metrics I turn on and uploads new data in the background. No third-party export apps.</span></li>
-    <li><strong>It lands in my own AWS account</strong><span>A tiny serverless backend stores everything in a database I own. Nothing goes to anyone else's servers.</span></li>
-    <li><strong>I look at it, or ask Claude</strong><span>A dashboard works in any browser, and a Claude connector lets me ask things like "how has my VO2 max changed this month?"</span></li>
+    <li><strong>The iPhone app reads Apple Health</strong><span>I pick which data types to share. The app uploads new readings when I open it and about once an hour in the background.</span></li>
+    <li><strong>My own server stores it</strong><span>A small server on my AWS account keeps the readings. No third-party health service sits in the middle.</span></li>
+    <li><strong>I look at it anywhere</strong><span>A web dashboard shows charts and trends on my phone, my laptop or anything else with a browser.</span></li>
   </ol>
 
   <h2>What works today</h2>
   <div class="features">
-    <div><strong>Automatic sync</strong><span>New Apple Health data uploads on its own, with a toggle for each type of data.</span></div>
-    <div><strong>VO2 max and heart</strong><span>Cardio fitness, resting and walking heart rate, and HRV calculated beat to beat from Apple Watch readings.</span></div>
-    <div><strong>Sleep with stages</strong><span>Each night's sleep comes over with its core, deep, REM and awake stages.</span></div>
-    <div><strong>Activity and workouts</strong><span>Steps, distance, active energy and workouts, without double counting when the iPhone and Watch both record.</span></div>
-    <div><strong>Dashboard anywhere</strong><span>Charts for today, the week, the month and beyond, in any browser. It can live on the iPhone home screen like an app.</span></div>
-    <div><strong>Ask Claude</strong><span>Claude reads the data through its own connector and can spot trends across weeks and months.</span></div>
-    <div><strong>Clear error codes</strong><span>A sync log and short error codes make it easy to see what went wrong and why.</span></div>
+    <div><strong>The data I care about</strong><span>Steps, activity, heart rate, resting heart rate, heart rate variability, VO&#8322; max, weight and body composition, blood oxygen, breathing rate, sleep and workouts.</span></div>
+    <div><strong>Sleep with stages</strong><span>Each night is kept with its core, deep, REM and awake stages, not just a total.</span></div>
+    <div><strong>Two kinds of HRV</strong><span>Apple's own HRV reading, plus RMSSD worked out from the Apple Watch's beat-to-beat recordings.</span></div>
+    <div><strong>Charts for any range</strong><span>Today by the hour, the last 7, 30 or 90 days, a year, or any custom dates, all in my local time zone.</span></div>
+    <div><strong>What does this mean?</strong><span>Every metric has an info button that explains what it measures and what a typical range looks like.</span></div>
+    <div><strong>Ask Claude</strong><span>A Claude connector lets me ask questions like &ldquo;how has my sleep been this month?&rdquo; and get answers from my own data.</span></div>
+    <div><strong>Easy to trust</strong><span>The dashboard shows when the phone last synced, and an activity log explains any problem in plain words, with an error code to look up.</span></div>
   </div>
-  <p class="note">Built for me alone, on iPhone and Apple Watch. It isn't open to other people.</p>
+  <p class="note">The iPhone app isn't in the App Store; I install it on my own phone from Xcode.</p>
 
   <h2 id="privacy">Privacy</h2>
   <div class="privacy">
     <ul>
-      <li><strong>My data, my account.</strong> Health data is stored only in my own AWS account, not with a third-party service.</li>
-      <li><strong>Encrypted.</strong> Data is sent over HTTPS and encrypted at rest in the database.</li>
-      <li><strong>Locked down.</strong> The iPhone app, the dashboard and the Claude connector each need their own key or sign-in.</li>
+      <li><strong>My own server.</strong> The data lives in my AWS account, not with a health or advertising company.</li>
+      <li><strong>Encrypted.</strong> Everything travels over HTTPS and is stored encrypted on AWS.</li>
+      <li><strong>Locked down.</strong> Only my email address can sign in to the dashboard, and the phone needs a secret upload key to send data.</li>
     </ul>
   </div>
 
